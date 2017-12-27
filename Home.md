@@ -22,6 +22,7 @@ Looking closely, you will see that this environment is fully targeted for the Mi
 * Configuration
 * Installation
   * Unix Environment
+  * MacOS Environment (TODO)
   * Windows Environment (TODO)
 * Final Thoughts
 
